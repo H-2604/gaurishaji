@@ -34,7 +34,9 @@ export default function BehindTheChair() {
         <div className="mb-14 grid gap-6 md:grid-cols-12">
           <h2 className="font-display text-5xl font-light md:col-span-7 md:text-7xl">Behind the chair</h2>
           <p className="max-w-sm self-end text-mink md:col-span-5">
-            Skin prep, blending, pinning and the final touches. A look at how she works.
+            Skin prep, blending, hairstyling and the final touches.
+            <br />
+            A look at how she works.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-5 md:grid-cols-12 md:gap-6">

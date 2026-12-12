@@ -56,7 +56,7 @@ export default function Looks() {
     <div className="flex items-end justify-between gap-6 px-6 md:px-10">
       <h2 className="font-display text-5xl font-light md:text-7xl">The looks</h2>
       <p className="max-w-xs pb-2 text-sm text-ivory/60">
-        {looks.length} looks across bridal, editorial, glam and hair. Tap any to see it full size.
+        {looks.length} looks across bridal, editorial, glam and hair.
       </p>
     </div>
   );
